@@ -10,11 +10,18 @@ Welcome to the 42SOF wiki!
 | 데이터베이스 자동화 백업| [백업 방법](https://github.com/earthkingman/NodeJS-React-42StackOverFlow/wiki/%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4-%EC%9E%90%EB%8F%99%ED%99%94-%EB%B0%B1%EC%97%85) |
 
 ## 단위 기능 목록
+
+### backend
 |기능| 링크 |
 |---|:---:|
 | Error Class | [상세 보기](https://github.com/earthkingman/NodeJS-React-42StackOverFlow/wiki/Error-Class) |
 | Validation| [상세 보기](https://github.com/earthkingman/NodeJS-React-42StackOverFlow/wiki/Validation) |
-| API 보안 | [상세 보기](https://github.com/earthkingman/42Swim/wiki/API-%EB%B3%B4%EC%95%88)
+| API 보안 | [상세 보기](https://github.com/earthkingman/42Swim/wiki/API-%EB%B3%B4%EC%95%88) |
+
+### frontend 
+|기능| 링크 |
+|---|:---:|
+| SWR| [상세보기](https://github.com/innovationacademy-kr/42Swim/wiki/SWR) |
 
 ## 성능 이슈
 |기능| 링크 |
@@ -29,3 +36,6 @@ Welcome to the 42SOF wiki!
 | EC2  address already in use :::5000 | [ EC2  address already in use :::5000](https://github.com/earthkingman/NodeJS-React-42StackOverFlow/wiki/%EC%9D%B4%EB%AF%B8-%EC%82%AC%EC%9A%A9%EC%A4%91%EC%9D%B8-%ED%8F%AC%ED%8A%B8%EB%B2%88%ED%98%B8) |
 | Mysql 연결 에러| [ Mysql 연결 에러](https://github.com/earthkingman/NodeJS-React-42StackOverFlow/wiki/%5Bmysql%5D-Access-denied-for-user-'root'@'ip'-(using-password:-YES)) |
 
+## 프로젝트 관련 링크 
+
+- [ 피그마 링크 ](https://www.figma.com/file/zff6E7KNzsmjK3LKF1OCLY?embed_host=notion&kind=&node-id=0%3A1&viewer=1)

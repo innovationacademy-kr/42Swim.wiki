@@ -11,9 +11,51 @@
 
 * Redis 로 구현시
 >* 유저가 글을 쓰거나 좋아요를 누르거나 채택을 할때 유저 데이터에서 점수를 업데이트가 매우 빠르게 가능하기 때문에 해당 동작들이 가볍게 동작가능함
+>```js
+> async updateRank(userId: number, score: number) {
+>        redisClient.zincrby('total_rank', score, String(userId), (err, result) => {
+>            if (err) console.log(err);
+>        })
+>
+>        redisClient.zincrby('month_rank', score, String(userId), (err, result) => {
+>            if (err) console.log(err);
+>        })
+>    }
+>```
 >* 메인 페이지에서 점수로 유저를 정렬하여 1~10위 유저 정보를 보여주는 것 또한 sorted set을 이용하면 매우 빠르게 정렬된 데이터를 가져올 수 있음
+>```js
+>async getTotalRanker(range: number) {
+>        const getAsync = util.promisify(redisClient.zrevrange).bind(redisClient);
+>        const temp = await getAsync('total_rank', 0, range - 1, 'withscores');
+>        return temp;
+>    }
+>
+>    async getMonthRanker(range: number) {
+>        const getAsync = util.promisify(redisClient.zrevrange).bind(redisClient);
+>        const temp = await getAsync('month_rank', 0, range - 1, 'withscores');
+>        return temp;
+>    }
+>```
 >* 다만 sorted set은 key-value 이기 때문에 유저의 닉네임과 프로필은 redis에 추가로 저장하여 1~10위 유저의 경우 이 정보도 조회하여 가져와야함 그러나 이 동작도 매우 빠르게 수행 가능함
-
+>```js
+>async getTotalRankerInfo(range: number) {
+>        const totalRanker = await this.getTotalRanker(range);
+>        const totalRankerInfo = [];
+>        for (let i = 0; i < range; i++) {
+>            const id = Number(totalRanker[i * 2]);
+>            const photo = await this.getUserProfile(id);
+>            const nickname = await this.getUserName(id);
+>            const ranker = {
+>                id: id,
+>                score: totalRanker[i * 2 + 1],
+>                photo: photo,
+>                nickname: nickname
+>            };
+>            totalRankerInfo.push(ranker);
+>        }
+>        return totalRankerInfo;
+>    }
+>```
 ### Redis 로 랭킹시스템 구현
 
 * 필요한 데이터

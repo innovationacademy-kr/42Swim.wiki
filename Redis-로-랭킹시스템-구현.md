@@ -30,3 +30,8 @@
 
 * 유저 프로필 사진
 >* Redis set에 userId_profile 를 key로 유저 프로필 사진 url 을 value로 사용하여 저장
+
+
+### 결과
+<img width="308" alt="스크린샷 2021-12-20 오후 9 23 34" src="https://user-images.githubusercontent.com/48669085/146766971-3b539e3a-8b81-49b4-bf9f-7b2800137a37.png">
+

@@ -26,7 +26,7 @@
 >* Sorted set을 사용하여 total_rank 라는 set에 유저 아이디를 key로 유저 월간 점수를 value로 사용하여 저장
 
 * 유저 닉네임
->* Redis set에 유저아이디_nickname 를 key로 닉네임을 value로 사용하여 저장
+>* Redis set에 userId_nickname 를 key로 닉네임을 value로 사용하여 저장
 
 * 유저 프로필 사진
->* Redis set에 유저아이디_profile 를 key로 유저 프로필 사진 url 을 value로 사용하여 저장
+>* Redis set에 userId_profile 를 key로 유저 프로필 사진 url 을 value로 사용하여 저장

@@ -29,7 +29,7 @@ Welcome to the 42SOF wiki!
 |---|:---:|
 | 질문 상세 페이지  | [상세 보기](https://github.com/earthkingman/NodeJS-React-42StackOverFlow/wiki/%EC%A7%88%EB%AC%B8-%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%83%81%EC%84%B8%EB%B3%B4%EA%B8%B0) |
 | 다른 사용자 조회 | [상세 보기](https://github.com/earthkingman/NodeJS-React-42StackOverFlow/wiki/%EB%8B%A4%EB%A5%B8-%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%A0%95%EB%B3%B4-%EC%A1%B0%ED%9A%8C) |
-| 페이지네이션 속도 개선 | [상세 보기](https://github.com/earthkingman/NodeJS-React-42StackOverFlow/wiki/%EA%B2%8C%EC%8B%9C%EA%B8%80-%ED%8E%98%EC%9D%B4%EC%A7%80-%EB%84%A4%EC%9D%B4%EC%85%98-%EC%98%A4%EB%A5%98-%ED%95%B4%EA%B2%B0-%EB%B0%8F--%EC%86%8D%EB%8F%84%EB%B9%84%EA%B5%90-(%EC%BB%A4%EB%B2%84%EB%A7%81-%EC%9D%B8%EB%8D%B1%EC%8B%B1--%EC%A0%81%EC%9A%A9)) |
+| 페이지네이션 속도 개선 | [상세 보기](https://github.com/innovationacademy-kr/42Swim/wiki/%EA%B2%8C%EC%8B%9C%EA%B8%80-%ED%8E%98%EC%9D%B4%EC%A7%80-%EB%84%A4%EC%9D%B4%EC%85%98-%EC%98%A4%EB%A5%98-%ED%95%B4%EA%B2%B0-%EB%B0%8F--%EC%86%8D%EB%8F%84%EB%B9%84%EA%B5%90-(%EC%BB%A4%EB%B2%84%EB%A7%81-%EC%9D%B8%EB%8D%B1%EC%8B%B1--%EC%A0%81%EC%9A%A9)) |
 
 ## 에러 기록
 |기능| 링크 |
